@@ -17,8 +17,8 @@
 <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/greetings.gif" align="right" width="320">
 
 - 🎓 **Academic Journey:** Pursuing BS Computer Science at COMSATS University Islamabad, Wah Campus.
-- 🗣️ **Community & Leadership:** Former General Secretary and Team Lead for Events at Google Developer Group (GDG).
-- 📊 **Certifications:** Google Data Analyst Certified.
+- 🗣️ **Community & Leadership:** General Secretary and former Team Lead for Events at Google Developer Group (GDG).
+- 📊 **Certifications:** Google Data Analyst Certified. Google AI Essentials
 
 ## 🎯 Core Focus & Future Objectives
 
@@ -55,6 +55,7 @@ In both development and system administration, I believe in proactive monitoring
 - VS Code
 - Intrusion Detection (Snort, Wazuh, Nmap, Zabbix)
 - MongoDB
+- SQLSERVER
       
 ---
 

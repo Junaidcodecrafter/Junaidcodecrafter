@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Education-COMSATS%20University-blue?style=for-the-badge&logo=googlescholar" />
   <img src="https://img.shields.io/badge/Location-Pakistan-green?style=for-the-badge&logo=googlemaps" />
-  <img src="https://img.shields.io/badge/Status-6th%20Semester-orange?style=for-the-badge&logo=codeforces" />
+  <img src="https://img.shields.io/badge/Status-7th%20Semester-orange?style=for-the-badge&logo=codeforces" />
 </p>
 
 ---
